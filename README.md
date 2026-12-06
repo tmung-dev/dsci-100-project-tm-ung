@@ -1,4 +1,4 @@
-# Template for UBC DSCI 100 2026 Fall
+UBC DSCI 100 2026 Fall Project
 
 Author: Tm Ung
 
